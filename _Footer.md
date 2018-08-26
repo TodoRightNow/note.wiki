@@ -1,0 +1,1 @@
+[查询网站](https://www.baidu.com)
