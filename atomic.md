@@ -1,4 +1,4 @@
-[子文件夹](https://github.com/TodoRightNow/note/wiki/atomic/sub)
+[子文件夹](/atomic/sub)
 ```  
 struct Node { int value; Node* next; };
 std::atomic<Node*> list_head (nullptr);
